@@ -23,11 +23,12 @@ Read only what you need:
 
 ## Core rules
 
-- Avoid `any`; use `unknown` when the value is truly dynamic.
+- Avoid `any`; use `unknown` when the value is truly dynamic. `any` is fine in test fixtures and config files.
 - Handle `null` and `undefined` explicitly.
 - Use branded types when different IDs or tokens should never be mixed.
 - Prefer discriminated unions over loosely related optional fields.
-- Keep public function signatures clear.
+- Give exported functions explicit parameter and return types.
+- Check React hook dependency arrays for stale closures.
 
 ## Gotchas
 
